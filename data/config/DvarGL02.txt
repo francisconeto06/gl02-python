@@ -1,0 +1,39 @@
+%DvarGL02.txt  --- cartao referencia para GL02
+% versão 2
+01	0000	%01 ID 
+02	-20	%02 latitude
+03	-67	%03 longitude
+04	0.350	%04 altitude
+05	0	%05 rede
+06	0	%06 IDLocal
+09	0	%10 aberto
+
+10	15.0	%10 horaUTC (decimal)
+11	20251115 	%11 anomesdia
+12	0	%12 declinaçao (radianos
+13	0	%13 eq. do tempo (horas)
+14	0	%14 D2D0= fator corr. dist. Sol-Terra
+15	1365	%15 cste. Solar Soo  So
+16	95	%16 Soouv  --> Souv
+17	535	%17 Soovis --> Sovis
+18	126	%18 Soonir --> Sonir
+19	568	%19 Sooirs --> Soirs
+20	0	%20 aberto
+
+21	950	%21 pressão hPa
+22	25	%22 temperatura oC
+23	65	%23 umidade (%)
+24	2.5	%24 agua precipitavel w gcm-2
+25	800	%25 pressão ponderada hPa
+26	0	%26 aberto
+30	0	%30 aberto
+
+31	0.217	%31 coluna O3 cm.atm
+32	360	%32 concentração CO2 ppm
+33	0.2	%33 AOD
+34	1.4	%34 coef. Angstrom
+40	0	%40 aberto	
+
+41	0.09	%41 refletancia minima VIS 0.6 mic 
+42	0	%42 refletancia minima NIR 0.75 mic
+50	0	%50 aberto

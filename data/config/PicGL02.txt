@@ -1,0 +1,79 @@
+%PicGL02 - Parametros Campos  GL02 AmericaSurCentral
+%campos de parametros atmosfericos e de superficie
+%arquivos iniciais baixa resolucao
+%atualizacao 20250406
+
+%pressao - campo eta - invalido para MSG
+%1.3329 %xx fator conversao mmHg-> hPa
+
+1.3329	%01 fator conversao mmHg-> hPa
+641     %02 Nlinhas
+601     %03 Ncolunas
+-55     %04 latini
++25	%05 latfin
+.125	%06 dlat
+-100	%07 lonini
+-25	%08 lonfin
+.125	%09 dlon
+0	%10 em aberto
+
+
+%O3 - campo OMI - arq. bin
+1e-5    %11 O3 fator conversao --> mm STP
+180     %12 Nlinhas
+360     %13 Ncolunas
+89.5    %14 latini
+-89.5   %15 latfin
+-1      %16 dlat
+-179.5  %17 lonini
+179.5   %18 lonfin
+1       %19 dlon   
+0	%20 em aberto
+
+
+% agua precipitavel - arq .nc
+1e-2	%21 fator ajuste -> g.cm-2
+361	%22 Nlinhas
+576	%23 Ncolunas
+-90	%24 latini
++90	%25 latfin
+.5	%26 dlat
+%-179.375 %27 lonini
+-180	%27 lonini
+%+180	%28 lonfin
++179.375%28 lonfin
+.625	%29 dlon
+0	%30 em aberto
+
+% pressao media ponderada vapor - arq .nc
+1e-2	%31 fator ajuste -> g.cm-2
+361	%32 Nlinhas
+576	%33 Ncolunas
+-90	%34 latini
++90	%35 latfin
+.5	%36 dlat
+%-179.375 %37 lonini
+-180	%37 lonini
++179.375  %38 lonfin
+.625	%39 dlon
+0	%40 em aberto
+
+%FRmin  Totus0 - valido para longitude >-59 - arq .bin		
+1e-3	%41 fator conversao 0-1
+1500	%42 Nlin
+2000	%43 Ncol
+-37	%44 latini
++52.94	%45 latfin
+.06	%46 dlat
+-59	%47 lonini
++60.94	%48 lonfin
+.06	%49 dlon
+0	%50 em aberto
+
+%Aerossol - constante
+0.2      %51 AOD .55 micron
+1.4      %52 expoente Angstrom
+1.0      %53 omeagaerossol
+.5       %54 fator assimetria
+
+
